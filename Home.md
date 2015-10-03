@@ -18,7 +18,7 @@
 ## 그 외 자료
 1. [JAVA 6 한글 API 문서](http://khan0405.github.io/Java6API/)
 1. [[Git 설정 방법 정리|51.-Git-설정-방법-정리]]
-
+1. [Git branch 배우기](http://learnbranch.urigit.com/)
 
 
 
