@@ -7,6 +7,7 @@
 1. [[첫 번째 스터디 바로가기|01.-첫-번째-스터디]]
 1. [[두 번째 스터디 바로가기|02.-두-번째-스터디]]
 1. [[세 번째 스터디 바로가기|03.-세-번째-스터디]]
+1. [[네 번째 스터디 바로가기|04.-네-번째-스터디]]
 
 -----------------------------------------------------
 
@@ -19,6 +20,6 @@
 1. [JAVA 6 한글 API 문서](http://khan0405.github.io/Java6API/)
 1. [[Git 설정 방법 정리|51.-Git-설정-방법-정리]]
 1. [Git branch 배우기](http://learnbranch.urigit.com/)
-
+1. [[Concat String vs StringBuilder vs StringBuffer | 52.-Concat-String-vs-StringBuilder-vs-StringBuffer]]
 
 
